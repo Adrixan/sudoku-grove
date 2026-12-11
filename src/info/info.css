@@ -73,8 +73,7 @@
   padding: 1rem 1.25rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background: var(--glass);
-  backdrop-filter: blur(8px);
+  background: var(--surface);
 }
 .toc h2 {
   margin: 0 0 0.5rem;
