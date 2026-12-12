@@ -45,3 +45,8 @@ Last updated: 2026-11-15
 ## Open decisions (Peter, 2026-11-15)
 - `.agents/to-do.md`: color scheme proposal (keep, half step, or full guide pattern together with lernspiele).
 - Dependabot branch `origin/dependabot/npm_and_yarn/vite-8.3.7` is open (not touched by this run).
+
+## 2026-12-12: ui-smells fixes merged and released (release agent R4, Peter: "Proceed with release of all ui changes for all projects")
+- Merged `fix/ui-smells-2026-12-11` (5b54dec) into `main` as `f0c0787`; npm ci, audit 0, typecheck, 62 tests, build; CI green; pushed; fix branch deleted. Audit report: `~/code/ui-smells-alle-bestehenden-uis-gege/reports/sudoku-grove.md`.
+- Released with `npm run release` in `~/code/lernspiele.aufner.org`: release `20261212042307-2610624`, 708 files match SHA-256, 33 game URLs and 1 redirect return HTTP 200, backup `~/lernspiele-backup-20261212042307-2610624.tar.gz`.
+- Nothing open from the audit.
